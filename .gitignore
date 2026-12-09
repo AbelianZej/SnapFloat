@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+._*
+
+# 构建产物
+SnapFloat.app/
+*.app/
+
+# 本地测试产物
+evidence/
+logs/
